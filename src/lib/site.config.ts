@@ -209,7 +209,7 @@ export const siteConfig: SiteConfig = {
   keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Turkish Society of Texas'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [],
+  social: [{ label: '', href: '' }],
   ein: '',
   phone: { display: '', tel: '' },
   addresses: [],
@@ -230,7 +230,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['volunteerUrl', 'ein', 'phone', 'address', 'guidestar', 'social', 'team'],
+  pending: ['volunteerUrl', 'ein', 'phone', 'address', 'guidestar', 'team'],
 }
 
 function configuredBasePath(): string {
